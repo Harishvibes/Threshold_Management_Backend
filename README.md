@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Threshold-Based Alert Management System — Backend (FSD-44)
 
 Spring Boot REST API for configuring numeric threshold rules, submitting monitored values, and automatically generating persisted alerts when thresholds are breached.
@@ -214,3 +215,6 @@ Open `http://localhost:8080/swagger-ui/index.html` and run these calls in order:
 - Re-authorize with the ADMIN `accessToken`:
   - `GET /api/alerts` -> **Expected:** `200 OK` (shows all alerts).
   - `DELETE /api/thresholds/<THRESHOLD_ID>` -> **Expected:** `200 OK` with `data.active = false`.
+=======
+# Threshold_Alert_Backend
+>>>>>>> 6d61ac0fed7db0865d79e833b1d95bbccbda0a9e
