@@ -69,5 +69,4 @@ All error responses follow `{ "success": false, "message": "...", "status": ...,
 | Resource | URL |
 |---|---|
 | **Live Backend** | [https://threshold-management.onrender.com/](https://threshold-management.onrender.com/) |
-| **Live Swagger UI** | [https://threshold-management.onrender.com/swagger-ui/index.html](https://threshold-management.onrender.com//swagger-ui/index.html) |
 | **Local Swagger UI** (when running locally) | [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html) |
